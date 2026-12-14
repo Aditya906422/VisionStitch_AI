@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.hypothesis/
+
+# Node / Next.js
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+
+# Environment & secrets
+.env
+.env.local
+apps/web/.env.local
+
+# Raw datasets & local captures
+ml/datasets/*/raw/
+*.jpg
+*.jpeg
+*.png
+!docs/screens/*.png
+
+# OS / Editor
+.DS_Store
+Thumbs.db
